@@ -66,7 +66,7 @@ $tcari=$_POST['tcari'];
                   <!-- /.card-header -->
                   <div class="card-body">
                    <table><tr><td>
-                    <a href="./?page=ajukan-pengaduan" class="btn btn-primary">Ajukan</a></td>
+                    <a href="./?page=ajukan_pengaduan" class="btn btn-primary">Ajukan</a></td>
                     <td>
                       
                     </table>

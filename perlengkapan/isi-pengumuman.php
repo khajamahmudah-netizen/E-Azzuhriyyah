@@ -99,8 +99,8 @@ if ($id <= 0) {
           <nav aria-label="breadcrumb">
             <ol class="breadcrumb float-sm-end">
               <li class="breadcrumb-item"><a href="./?page=dashboard">Home</a></li>
-              <li class="breadcrumb-item"><a href="./?page=pengumuman">Data pengumuman</a></li>
-              <li class="breadcrumb-item active" aria-current="page">Isi Pengumuman</li>
+              <li class="breadcrumb-item"><a href="./?page=pengumuman">Isi pengumuman</a></li>
+              
             </ol>
           </nav>
         </div>

@@ -18,7 +18,7 @@ switch ($p){
 	case 'pengaduan':
 		require_once 'aduan-fasilitas.php';
 		break;
-	case 'ajukan-pengaduan':
+	case 'ajukan_pengaduan':
 		require_once 'form-aduan.php';
 		break;
 	case 'dashboard':

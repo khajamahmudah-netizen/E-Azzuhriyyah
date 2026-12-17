@@ -143,10 +143,7 @@ if($_POST['csimpan']){
                   	</form>
                   </div>
  
- echo "<script>
-                alert('Gagal menghapus data atau data tidak ditemukan!');
-                window.location.href = './?page=pengumuman';
-              </script>";
+ 
                   <!-- /.card-body -->
                   <div class="card-footer">
                   Tunggu beberapa waktu untuk ditindak lanjuti </div>
